@@ -1,0 +1,7 @@
+id = "rune-text"
+name = "Editor Archivos"
+version = "0.4.1"
+contract = "1.15"
+entry = "init.js"
+capabilities = ["workspace-write", "embeds"]
+description = "Archivos del proyecto con edición manual con colores y vista Markdown."
