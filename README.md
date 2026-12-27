@@ -26,3 +26,7 @@ La fuente vive en `plugin`. La versión anterior, con página web propia (`src/`
 ```sh
 node --test "tests/*.test.cjs"
 ```
+
+## Licencia
+
+[MIT](LICENSE). Podés usarlo, modificarlo y compartirlo conservando el aviso de copyright.
